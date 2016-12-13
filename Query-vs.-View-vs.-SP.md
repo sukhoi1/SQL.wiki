@@ -1,1 +1,1 @@
-### Query vs. View vs. SP
+* Execution plan: Query vs. vs. SP.
